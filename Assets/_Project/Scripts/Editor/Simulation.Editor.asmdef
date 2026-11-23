@@ -1,0 +1,7 @@
+{
+  "name": "Simulation.Editor",
+  "rootNamespace": "Simulation.EditorTools",
+  "references": ["Simulation.Runtime", "Simulation.MLAgents", "Unity.ML-Agents", "Unity.AI.Navigation"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false
+}

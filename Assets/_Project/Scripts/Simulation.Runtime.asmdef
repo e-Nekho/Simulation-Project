@@ -1,0 +1,6 @@
+{
+  "name": "Simulation.Runtime",
+  "rootNamespace": "Simulation",
+  "references": ["Unity.AI.Navigation", "Unity.InputSystem"],
+  "autoReferenced": true
+}

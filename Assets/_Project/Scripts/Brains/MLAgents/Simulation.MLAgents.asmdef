@@ -1,0 +1,6 @@
+{
+  "name": "Simulation.MLAgents",
+  "rootNamespace": "Simulation.Brains.MLAgents",
+  "references": ["Simulation.Runtime", "Unity.ML-Agents"],
+  "autoReferenced": true
+}
